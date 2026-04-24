@@ -1,0 +1,9 @@
+venv/
+pyvenv.cfg
+__pycache__/
+*.pyc
+*.pkl
+logs/
+outputs/
+plots/
+.env
